@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """ Find a match with regex """
 
+import utils.clients
+import utils.http_session
+import utils.transport
 import utils.session
 from pymongo import MongoClient
 
